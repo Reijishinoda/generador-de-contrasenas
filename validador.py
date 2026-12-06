@@ -39,6 +39,6 @@ if __name__ == "__main__":
         try:
             longitud = validar_configuracion(entrada, categorias)
         except ValueError as error:
-            print(error)
+            print(f"ERROR: {error}")
         else:
             print(f"Configuración válida: {longitud} caracteres. Categorías: {', '.join(categorias)}.")
